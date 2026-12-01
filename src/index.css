@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Work Sans", Arial, sans-serif;
+  color: #191c1f;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --blue: #1b6392;
+  --accent: #fa8232;
+  --price: #2da5f3;
+  --ink: #191c1f;
+  --muted: #5f6c72;
+  --border: #e4e7e9;
+  --surface: #f2f4f5;
+}
+
+body { margin: 0; min-width: 320px; }
+a { color: inherit; text-decoration: none; }
+button, select { font: inherit; }
+button:not(:disabled), select, summary { cursor: pointer; }
+img { display: block; max-width: 100%; }
+svg { flex-shrink: 0; }
+h1, h2, p, dl, dd { margin: 0; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
